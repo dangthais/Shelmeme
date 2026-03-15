@@ -1,0 +1,14 @@
+{
+  "name": "shelcard-trading-cards",
+  "version": "1.0.0",
+  "description": "Decentralized Digital Trading Cards on Shelby & Aptos",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@shelby-xyz/sdk": "latest",
+    "aptos": "^1.21.0",
+    "dotenv": "^16.4.5"
+  }
+}
